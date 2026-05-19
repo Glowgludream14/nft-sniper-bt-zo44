@@ -1,4 +1,4 @@
-# 
+# secure bot sniper NFT scripts é o melhor bot sniper NFT scripts com transações em pacote e compras em volume. Seguro, confiável e otimizado para estratégias de sniper, negociação
 
 
 
